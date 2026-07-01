@@ -104,7 +104,3 @@ export function usePendingCount() {
   }, [])
   return count
 }
-
-// Legacy aliases
-export const useOrders = useRequests
-export const updateOrderStatus = updateRequestStatus

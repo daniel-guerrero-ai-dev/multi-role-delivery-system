@@ -23,10 +23,6 @@ function useDomiciliarios() {
   return list
 }
 
-function getCurrentMonth() {
-  return new Date().toISOString().slice(0, 7)
-}
-
 export default function Configuracion() {
   const { config, loading: cfgLoading } = useConfig()
   const domis = useDomiciliarios()
