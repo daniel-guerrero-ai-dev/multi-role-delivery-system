@@ -3,8 +3,8 @@ import { collection, query, where, getDocs } from 'firebase/firestore'
 import { db, ORG_ID } from '../firebase'
 import { updateRequestStatus, generatePedidoId, confirmarDevolucion } from '../hooks/useOrders'
 
-const N8N_NOTIF_DOMI    = 'https://n8n.metawarrioragency.com/webhook/ican-notif-domi'
-const N8N_NOTIF_SOLICIT = 'https://n8n.metawarrioragency.com/webhook/ican-notif-solicitante'
+const N8N_NOTIF_DOMI    = 'https://your-n8n.domain/webhook/notify-delivery-agent'
+const N8N_NOTIF_SOLICIT = 'https://your-n8n.domain/webhook/notify-requester'
 
 const POP_LABELS = {
   hsh: 'HSH',

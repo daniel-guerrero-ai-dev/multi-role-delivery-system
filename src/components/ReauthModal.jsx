@@ -3,7 +3,7 @@ import { reauthenticateWithCredential, EmailAuthProvider } from 'firebase/auth'
 import { doc, getDoc } from 'firebase/firestore'
 import { auth, db, ORG_ID } from '../firebase'
 
-const OTP_WEBHOOK = 'https://metawarrioragency.com/webhook/otp-catedra-admin'
+const OTP_WEBHOOK = 'https://your-n8n.domain/webhook/otp-admin'
 const OTP_TTL_MS = 5 * 60 * 1000 // 5 minutos
 
 function generateCode() {

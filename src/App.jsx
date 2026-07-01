@@ -20,7 +20,7 @@ export default function App() {
     return onAuthStateChanged(auth, u => setUser(u))
   }, [])
 
-  if (user === undefined) return <div className="splash">ican</div>
+  if (user === undefined) return <div className="splash">DeliveryOS</div>
   if (!user) return <Login />
 
   const NAV = [
@@ -34,7 +34,7 @@ export default function App() {
   return (
     <div className="app-shell">
       <nav className="top-nav">
-        <div className="nav-logo">ican <span>/ Cátedra de la Paz</span></div>
+        <div className="nav-logo">DeliveryOS</div>
         <div className="nav-links">
           {NAV.map(n => (
             <button

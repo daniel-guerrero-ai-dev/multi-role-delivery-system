@@ -23,8 +23,8 @@ export default function Login() {
   return (
     <div className="login-wrap">
       <div className="login-card">
-        <div className="login-logo">ican</div>
-        <p className="login-sub">Panel Cátedra de la Paz</p>
+        <div className="login-logo">DeliveryOS</div>
+        <p className="login-sub">Panel de administración</p>
         <form onSubmit={handleSubmit}>
           <input
             type="email"

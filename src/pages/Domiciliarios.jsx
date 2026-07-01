@@ -15,9 +15,9 @@ const ZONA_COLORS = {
   metropolitana: '#34d399',
 }
 
-const TG_BOT = 'catedrapaz_domi_bot'
+const TG_BOT = 'your_delivery_bot'
 const INVITE_TTL_MS = 48 * 60 * 60 * 1000
-const WEBHOOK_APROBAR = 'https://metawarrioragency.com/webhook/catedra-domi-aprobado'
+const WEBHOOK_APROBAR = 'https://your-n8n.domain/webhook/delivery-agent-approved'
 
 function generateToken() {
   return 'domi_' + Math.random().toString(36).slice(2, 9).toUpperCase()

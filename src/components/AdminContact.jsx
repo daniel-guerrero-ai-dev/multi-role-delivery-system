@@ -10,8 +10,8 @@ function generateToken() {
   return String(Math.floor(100000 + Math.random() * 900000))
 }
 
-const TG_BOT = 'catedrapaz_admin_bot'
-const WA_BOT_NUMBER = '58XXXXXXXXX' // pendiente — Asael debe proveer el número WA de la fundación
+const TG_BOT = 'your_admin_bot'
+const WA_BOT_NUMBER = 'XXXXXXXXXXX'
 const WA_CONFIGURADO = !WA_BOT_NUMBER.includes('X')
 
 function maskWA(num) {
